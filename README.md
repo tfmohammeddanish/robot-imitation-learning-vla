@@ -85,6 +85,4 @@ results/                   # measured metrics, checkpoint, example GIF, plots
 
 The simulator separates local command conventions from world movement. In a real deployment, the action abstraction could be mapped to a robot controller and gripper interface with appropriate interlocks and calibration. This repository does not send any commands to real equipment.
 
-For a real Robotiq Hand-E interface, see [MohabAnwar921/robotiq-grippers-python-interface](https://github.com/MohabAnwar921/robotiq-grippers-python-interface) (MIT-licensed upstream project). No upstream source is copied or executed here. It is a reference for a possible future hardware adapter, not a component of the tested demonstration.
-
 Potential extensions: actual LeRobot dataset export, PyTorch model training, Isaac Sim / MuJoCo benchmarking, learned visual encoders, OpenVLA or SmolVLA integration, and evaluation on genuinely unseen embodiments. These are future work, not claimed implementations.
