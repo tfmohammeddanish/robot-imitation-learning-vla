@@ -1,0 +1,31 @@
+{
+  "simulation": "10x10 tabletop, two local-axis conventions",
+  "implementation": "NumPy CPU MLP",
+  "train_episodes": 800,
+  "validation_episodes": 160,
+  "test_episodes": 240,
+  "train_samples": 12385,
+  "validation_samples": 2345,
+  "train_accuracy": 1.0,
+  "validation_accuracy": 1.0,
+  "closed_loop_success": 1.0,
+  "success_by_embodiment": {
+    "0": 1.0,
+    "1": 1.0
+  },
+  "success_by_instruction": {
+    "Move the red block to the green target.": 1.0,
+    "Move the red block to the yellow target.": 1.0,
+    "Move the blue block to the green target.": 1.0,
+    "Move the blue block to the yellow target.": 1.0
+  },
+  "mean_steps_success": 15.520833333333334,
+  "elapsed_seconds": 11.46,
+  "seeds": {
+    "train": 101,
+    "validation": 202,
+    "test": 303,
+    "weights": 7,
+    "shuffle": 8
+  }
+}

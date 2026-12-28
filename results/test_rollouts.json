@@ -1,0 +1,1682 @@
+[
+  {
+    "episode": 0,
+    "embodiment": 0,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "episode": 1,
+    "embodiment": 1,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 22
+  },
+  {
+    "episode": 2,
+    "embodiment": 0,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 20
+  },
+  {
+    "episode": 3,
+    "embodiment": 1,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 18
+  },
+  {
+    "episode": 4,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 19
+  },
+  {
+    "episode": 5,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 8
+  },
+  {
+    "episode": 6,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "episode": 7,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 19
+  },
+  {
+    "episode": 8,
+    "embodiment": 0,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "episode": 9,
+    "embodiment": 1,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 15
+  },
+  {
+    "episode": 10,
+    "embodiment": 0,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 11
+  },
+  {
+    "episode": 11,
+    "embodiment": 1,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "episode": 12,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 10
+  },
+  {
+    "episode": 13,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 21
+  },
+  {
+    "episode": 14,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 25
+  },
+  {
+    "episode": 15,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 11
+  },
+  {
+    "episode": 16,
+    "embodiment": 0,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "episode": 17,
+    "embodiment": 1,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 19
+  },
+  {
+    "episode": 18,
+    "embodiment": 0,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 7
+  },
+  {
+    "episode": 19,
+    "embodiment": 1,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "episode": 20,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "episode": 21,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 11
+  },
+  {
+    "episode": 22,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "episode": 23,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 21
+  },
+  {
+    "episode": 24,
+    "embodiment": 0,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 18
+  },
+  {
+    "episode": 25,
+    "embodiment": 1,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 18
+  },
+  {
+    "episode": 26,
+    "embodiment": 0,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "episode": 27,
+    "embodiment": 1,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 9
+  },
+  {
+    "episode": 28,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "episode": 29,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "episode": 30,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "episode": 31,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "episode": 32,
+    "embodiment": 0,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 8
+  },
+  {
+    "episode": 33,
+    "embodiment": 1,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "episode": 34,
+    "embodiment": 0,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "episode": 35,
+    "embodiment": 1,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "episode": 36,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 19
+  },
+  {
+    "episode": 37,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "episode": 38,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "episode": 39,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "episode": 40,
+    "embodiment": 0,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 22
+  },
+  {
+    "episode": 41,
+    "embodiment": 1,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "episode": 42,
+    "embodiment": 0,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "episode": 43,
+    "embodiment": 1,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 10
+  },
+  {
+    "episode": 44,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "episode": 45,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 11
+  },
+  {
+    "episode": 46,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 19
+  },
+  {
+    "episode": 47,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "episode": 48,
+    "embodiment": 0,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "episode": 49,
+    "embodiment": 1,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 19
+  },
+  {
+    "episode": 50,
+    "embodiment": 0,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "episode": 51,
+    "embodiment": 1,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 12
+  },
+  {
+    "episode": 52,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "episode": 53,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "episode": 54,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 18
+  },
+  {
+    "episode": 55,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 11
+  },
+  {
+    "episode": 56,
+    "embodiment": 0,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 20
+  },
+  {
+    "episode": 57,
+    "embodiment": 1,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 22
+  },
+  {
+    "episode": 58,
+    "embodiment": 0,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "episode": 59,
+    "embodiment": 1,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "episode": 60,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 9
+  },
+  {
+    "episode": 61,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 8
+  },
+  {
+    "episode": 62,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 18
+  },
+  {
+    "episode": 63,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 25
+  },
+  {
+    "episode": 64,
+    "embodiment": 0,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 20
+  },
+  {
+    "episode": 65,
+    "embodiment": 1,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 4
+  },
+  {
+    "episode": 66,
+    "embodiment": 0,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "episode": 67,
+    "embodiment": 1,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 7
+  },
+  {
+    "episode": 68,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 23
+  },
+  {
+    "episode": 69,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 15
+  },
+  {
+    "episode": 70,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "episode": 71,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 22
+  },
+  {
+    "episode": 72,
+    "embodiment": 0,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "episode": 73,
+    "embodiment": 1,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "episode": 74,
+    "embodiment": 0,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "episode": 75,
+    "embodiment": 1,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "episode": 76,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 19
+  },
+  {
+    "episode": 77,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 19
+  },
+  {
+    "episode": 78,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 15
+  },
+  {
+    "episode": 79,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 20
+  },
+  {
+    "episode": 80,
+    "embodiment": 0,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 18
+  },
+  {
+    "episode": 81,
+    "embodiment": 1,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 11
+  },
+  {
+    "episode": 82,
+    "embodiment": 0,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 22
+  },
+  {
+    "episode": 83,
+    "embodiment": 1,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "episode": 84,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 15
+  },
+  {
+    "episode": 85,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 23
+  },
+  {
+    "episode": 86,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 10
+  },
+  {
+    "episode": 87,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 10
+  },
+  {
+    "episode": 88,
+    "embodiment": 0,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 21
+  },
+  {
+    "episode": 89,
+    "embodiment": 1,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 15
+  },
+  {
+    "episode": 90,
+    "embodiment": 0,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "episode": 91,
+    "embodiment": 1,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "episode": 92,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 12
+  },
+  {
+    "episode": 93,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "episode": 94,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "episode": 95,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "episode": 96,
+    "embodiment": 0,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 11
+  },
+  {
+    "episode": 97,
+    "embodiment": 1,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "episode": 98,
+    "embodiment": 0,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 10
+  },
+  {
+    "episode": 99,
+    "embodiment": 1,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 12
+  },
+  {
+    "episode": 100,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 19
+  },
+  {
+    "episode": 101,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "episode": 102,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "episode": 103,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "episode": 104,
+    "embodiment": 0,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 9
+  },
+  {
+    "episode": 105,
+    "embodiment": 1,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 11
+  },
+  {
+    "episode": 106,
+    "embodiment": 0,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "episode": 107,
+    "embodiment": 1,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 9
+  },
+  {
+    "episode": 108,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 9
+  },
+  {
+    "episode": 109,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 7
+  },
+  {
+    "episode": 110,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 23
+  },
+  {
+    "episode": 111,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 10
+  },
+  {
+    "episode": 112,
+    "embodiment": 0,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "episode": 113,
+    "embodiment": 1,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 18
+  },
+  {
+    "episode": 114,
+    "embodiment": 0,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 24
+  },
+  {
+    "episode": 115,
+    "embodiment": 1,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 21
+  },
+  {
+    "episode": 116,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "episode": 117,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "episode": 118,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "episode": 119,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "episode": 120,
+    "embodiment": 0,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 11
+  },
+  {
+    "episode": 121,
+    "embodiment": 1,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 18
+  },
+  {
+    "episode": 122,
+    "embodiment": 0,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 18
+  },
+  {
+    "episode": 123,
+    "embodiment": 1,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 10
+  },
+  {
+    "episode": 124,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 18
+  },
+  {
+    "episode": 125,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 6
+  },
+  {
+    "episode": 126,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 12
+  },
+  {
+    "episode": 127,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 11
+  },
+  {
+    "episode": 128,
+    "embodiment": 0,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 11
+  },
+  {
+    "episode": 129,
+    "embodiment": 1,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 18
+  },
+  {
+    "episode": 130,
+    "embodiment": 0,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 19
+  },
+  {
+    "episode": 131,
+    "embodiment": 1,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "episode": 132,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "episode": 133,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 26
+  },
+  {
+    "episode": 134,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 20
+  },
+  {
+    "episode": 135,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 10
+  },
+  {
+    "episode": 136,
+    "embodiment": 0,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 9
+  },
+  {
+    "episode": 137,
+    "embodiment": 1,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "episode": 138,
+    "embodiment": 0,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "episode": 139,
+    "embodiment": 1,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 15
+  },
+  {
+    "episode": 140,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 7
+  },
+  {
+    "episode": 141,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 10
+  },
+  {
+    "episode": 142,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 11
+  },
+  {
+    "episode": 143,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 21
+  },
+  {
+    "episode": 144,
+    "embodiment": 0,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 20
+  },
+  {
+    "episode": 145,
+    "embodiment": 1,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 19
+  },
+  {
+    "episode": 146,
+    "embodiment": 0,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 23
+  },
+  {
+    "episode": 147,
+    "embodiment": 1,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "episode": 148,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 15
+  },
+  {
+    "episode": 149,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 15
+  },
+  {
+    "episode": 150,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 10
+  },
+  {
+    "episode": 151,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "episode": 152,
+    "embodiment": 0,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 10
+  },
+  {
+    "episode": 153,
+    "embodiment": 1,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 8
+  },
+  {
+    "episode": 154,
+    "embodiment": 0,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "episode": 155,
+    "embodiment": 1,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 18
+  },
+  {
+    "episode": 156,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 12
+  },
+  {
+    "episode": 157,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 18
+  },
+  {
+    "episode": 158,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "episode": 159,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 21
+  },
+  {
+    "episode": 160,
+    "embodiment": 0,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "episode": 161,
+    "embodiment": 1,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 23
+  },
+  {
+    "episode": 162,
+    "embodiment": 0,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 20
+  },
+  {
+    "episode": 163,
+    "embodiment": 1,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 21
+  },
+  {
+    "episode": 164,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 23
+  },
+  {
+    "episode": 165,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 15
+  },
+  {
+    "episode": 166,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 18
+  },
+  {
+    "episode": 167,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 9
+  },
+  {
+    "episode": 168,
+    "embodiment": 0,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 15
+  },
+  {
+    "episode": 169,
+    "embodiment": 1,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 7
+  },
+  {
+    "episode": 170,
+    "embodiment": 0,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 18
+  },
+  {
+    "episode": 171,
+    "embodiment": 1,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "episode": 172,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 15
+  },
+  {
+    "episode": 173,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 19
+  },
+  {
+    "episode": 174,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "episode": 175,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 18
+  },
+  {
+    "episode": 176,
+    "embodiment": 0,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 20
+  },
+  {
+    "episode": 177,
+    "embodiment": 1,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 6
+  },
+  {
+    "episode": 178,
+    "embodiment": 0,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "episode": 179,
+    "embodiment": 1,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 11
+  },
+  {
+    "episode": 180,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 21
+  },
+  {
+    "episode": 181,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 18
+  },
+  {
+    "episode": 182,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 9
+  },
+  {
+    "episode": 183,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 19
+  },
+  {
+    "episode": 184,
+    "embodiment": 0,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "episode": 185,
+    "embodiment": 1,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 15
+  },
+  {
+    "episode": 186,
+    "embodiment": 0,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "episode": 187,
+    "embodiment": 1,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 15
+  },
+  {
+    "episode": 188,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 12
+  },
+  {
+    "episode": 189,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "episode": 190,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "episode": 191,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 29
+  },
+  {
+    "episode": 192,
+    "embodiment": 0,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "episode": 193,
+    "embodiment": 1,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "episode": 194,
+    "embodiment": 0,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 26
+  },
+  {
+    "episode": 195,
+    "embodiment": 1,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 23
+  },
+  {
+    "episode": 196,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "episode": 197,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 26
+  },
+  {
+    "episode": 198,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 20
+  },
+  {
+    "episode": 199,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "episode": 200,
+    "embodiment": 0,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 19
+  },
+  {
+    "episode": 201,
+    "embodiment": 1,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "episode": 202,
+    "embodiment": 0,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 22
+  },
+  {
+    "episode": 203,
+    "embodiment": 1,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 25
+  },
+  {
+    "episode": 204,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "episode": 205,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 11
+  },
+  {
+    "episode": 206,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "episode": 207,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 19
+  },
+  {
+    "episode": 208,
+    "embodiment": 0,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 15
+  },
+  {
+    "episode": 209,
+    "embodiment": 1,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 6
+  },
+  {
+    "episode": 210,
+    "embodiment": 0,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 24
+  },
+  {
+    "episode": 211,
+    "embodiment": 1,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 6
+  },
+  {
+    "episode": 212,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 19
+  },
+  {
+    "episode": 213,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 9
+  },
+  {
+    "episode": 214,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "episode": 215,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "episode": 216,
+    "embodiment": 0,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "episode": 217,
+    "embodiment": 1,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 15
+  },
+  {
+    "episode": 218,
+    "embodiment": 0,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 13
+  },
+  {
+    "episode": 219,
+    "embodiment": 1,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 8
+  },
+  {
+    "episode": 220,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 9
+  },
+  {
+    "episode": 221,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 17
+  },
+  {
+    "episode": 222,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 21
+  },
+  {
+    "episode": 223,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "episode": 224,
+    "embodiment": 0,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 18
+  },
+  {
+    "episode": 225,
+    "embodiment": 1,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 12
+  },
+  {
+    "episode": 226,
+    "embodiment": 0,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "episode": 227,
+    "embodiment": 1,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 20
+  },
+  {
+    "episode": 228,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 20
+  },
+  {
+    "episode": 229,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 14
+  },
+  {
+    "episode": 230,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 21
+  },
+  {
+    "episode": 231,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 22
+  },
+  {
+    "episode": 232,
+    "embodiment": 0,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 20
+  },
+  {
+    "episode": 233,
+    "embodiment": 1,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 22
+  },
+  {
+    "episode": 234,
+    "embodiment": 0,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 16
+  },
+  {
+    "episode": 235,
+    "embodiment": 1,
+    "instruction": "Move the red block to the yellow target.",
+    "success": true,
+    "steps": 15
+  },
+  {
+    "episode": 236,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 12
+  },
+  {
+    "episode": 237,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the green target.",
+    "success": true,
+    "steps": 15
+  },
+  {
+    "episode": 238,
+    "embodiment": 0,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 20
+  },
+  {
+    "episode": 239,
+    "embodiment": 1,
+    "instruction": "Move the blue block to the yellow target.",
+    "success": true,
+    "steps": 24
+  }
+]

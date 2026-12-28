@@ -1,0 +1,28 @@
+{
+  "episode": {
+    "episode": 0,
+    "embodiment": 0,
+    "instruction": "Move the red block to the green target.",
+    "success": true,
+    "steps": 17
+  },
+  "actions": [
+    "west",
+    "west",
+    "south",
+    "south",
+    "south",
+    "south",
+    "close",
+    "east",
+    "east",
+    "east",
+    "east",
+    "north",
+    "north",
+    "north",
+    "north",
+    "north",
+    "open"
+  ]
+}
